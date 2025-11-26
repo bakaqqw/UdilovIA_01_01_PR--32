@@ -1,0 +1,11 @@
+C:\Users\st305a05\OneDrive\Рабочий стол\udilovvv\UdilovIA_01_01\bin\Debug\UdilovIA_01_01.exe.config
+C:\Users\st305a05\OneDrive\Рабочий стол\udilovvv\UdilovIA_01_01\bin\Debug\UdilovIA_01_01.exe
+C:\Users\st305a05\OneDrive\Рабочий стол\udilovvv\UdilovIA_01_01\bin\Debug\UdilovIA_01_01.pdb
+C:\Users\st305a05\OneDrive\Рабочий стол\udilovvv\UdilovIA_01_01\obj\Debug\UdilovIA_01_01.csproj.AssemblyReference.cache
+C:\Users\st305a05\OneDrive\Рабочий стол\udilovvv\UdilovIA_01_01\obj\Debug\UdilovIA_01_01.csproj.SuggestedBindingRedirects.cache
+C:\Users\st305a05\OneDrive\Рабочий стол\udilovvv\UdilovIA_01_01\obj\Debug\UdilovIA_01_01.Form1.resources
+C:\Users\st305a05\OneDrive\Рабочий стол\udilovvv\UdilovIA_01_01\obj\Debug\UdilovIA_01_01.Properties.Resources.resources
+C:\Users\st305a05\OneDrive\Рабочий стол\udilovvv\UdilovIA_01_01\obj\Debug\UdilovIA_01_01.csproj.GenerateResource.cache
+C:\Users\st305a05\OneDrive\Рабочий стол\udilovvv\UdilovIA_01_01\obj\Debug\UdilovIA_01_01.csproj.CoreCompileInputs.cache
+C:\Users\st305a05\OneDrive\Рабочий стол\udilovvv\UdilovIA_01_01\obj\Debug\UdilovIA_01_01.exe
+C:\Users\st305a05\OneDrive\Рабочий стол\udilovvv\UdilovIA_01_01\obj\Debug\UdilovIA_01_01.pdb
